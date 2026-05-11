@@ -1,4 +1,4 @@
-class ce_monitor extends uvm_driver;
+class ce_monitor extends uvm_monitor;
 
 `uvm_component_utils(ce_monitor)
 
